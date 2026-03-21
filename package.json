@@ -1,0 +1,26 @@
+{
+  "name": "sistema-crm",
+  "version": "1.0.0",
+  "description": "Sistema de CRM para empresas. **BASE DO SISTEMA** O sistema do CRM contará com um desenvolvimento total feito com base em JavaScript. Utilizando também HTML e CSS como base do front-end. **BANCO DE DADOS** O banco de dados utilizado no Sistema será um Banco de Dados relacional para armazenar e organizar a base de dados dos clientes.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thiagosaldanhamarinho-lgtm/Sistema-CRM.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/thiagosaldanhamarinho-lgtm/Sistema-CRM/issues"
+  },
+  "homepage": "https://github.com/thiagosaldanhamarinho-lgtm/Sistema-CRM#readme",
+  "dependencies": {
+    "@prisma/client": "^7.5.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "prisma": "^7.5.0"
+  }
+}
