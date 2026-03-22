@@ -11,3 +11,27 @@ generator client {
 datasource db {
   provider = "postgresql"
 }
+
+model User {
+  id        Int      @id @default(autoincrement())
+  name      String
+  email     String   @unique
+  createdAt DateTime @default(now())
+}
+
+model Customer {
+  id        Int          @id @default(autoincrement())
+  name      String
+  email     String       @unique
+  CPF       String       @unique 
+  telefone  String       @unique
+  createdAt DateTime     @default(now())
+  contacts  Contact[]    //Customer pode ter vários contatos
+}
+
+model Contact {
+  id        Int         @id @default(autoincrement())
+  name      String
+  customerId Int
+  customer   Customer @relation(fields: [customerId], references: [id])
+}
